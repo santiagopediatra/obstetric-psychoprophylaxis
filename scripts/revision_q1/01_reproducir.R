@@ -1,0 +1,8 @@
+stopifnot(getRversion()=="4.5.0")
+source("scripts/00_funciones.R")
+d <- readRDS(F_DAT)
+s <- readRDS(F_SPEC)
+r <- ajustar_rp(d[d$P2,], "CESAREA", s$AJUSTE$P2,rd=FALSE)
+control <- data.frame(t(colSums(d[c("P0","P1","P1T","P2","PV","PN")])),r[c("N","eventos","RP_aj","RP_aj_li","RP_aj_ls")])
+print(control)
+stopifnot(r$convergio,with(control,all(c(P0,P1T,P2,N,eventos,round(c(RP_aj,RP_aj_li,RP_aj_ls),2))==c(23613,21089,17776,17612,3175,.86,.79,.93))))
