@@ -1,0 +1,59 @@
+dag {
+Care
+Comorbidity [latent]
+EducationalLevel
+EthnicGroup
+GA [adjusted]
+HealthInsurance
+MaritalStatus
+MaternalAge
+Motivation [latent]
+Parity [latent]
+PriorCesarean [adjusted]
+Risk
+Timing
+Visits
+X [exposure]
+Y [outcome]
+Year
+Care -> Y
+Comorbidity -> Risk
+Comorbidity -> Timing
+Comorbidity -> Visits
+Comorbidity -> X
+Comorbidity -> Y
+EducationalLevel -> HealthInsurance
+EducationalLevel -> X
+EducationalLevel -> Y
+EthnicGroup -> EducationalLevel
+EthnicGroup -> X
+EthnicGroup -> Y
+HealthInsurance -> X
+HealthInsurance -> Y
+MaritalStatus -> X
+MaritalStatus -> Y
+MaternalAge -> Parity
+MaternalAge -> Timing
+MaternalAge -> X
+MaternalAge -> Y
+Motivation -> Visits
+Motivation -> X
+Motivation -> Y
+Parity -> PriorCesarean
+Parity -> Timing
+Parity -> X
+Parity -> Y
+PriorCesarean -> X
+PriorCesarean -> Y
+Risk -> Y
+Timing -> GA
+Visits -> X
+X -> Care
+X -> Risk
+X -> Timing
+X -> Y
+Y -> Timing
+Year -> X
+Year -> Y
+}
+

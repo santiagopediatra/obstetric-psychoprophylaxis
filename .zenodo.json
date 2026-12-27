@@ -1,0 +1,11 @@
+{
+  "title": "Obstetric psychoprophylaxis and maternal and neonatal outcomes at Hospital General Docente de Calderón, 2018–2023",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Vasco-Morales, Santiago"},
+    {"name": "Toapanta-Pinta, Paola"}
+  ],
+  "description": "<p>R software and aggregate results for a retrospective cohort study of recorded obstetric psychoprophylaxis and perinatal outcomes in Ecuador. The package supports figure reconstruction and aggregate consistency checks. Re-estimation requires authorized access to restricted clinical data. Code is licensed under MIT and original narrative documentation under CC BY 4.0. See LICENSE for scope.</p>",
+  "keywords": ["obstetric psychoprophylaxis", "cesarean delivery", "retrospective cohort", "perinatal epidemiology", "Ecuador"],
+  "license": "MIT"
+}
