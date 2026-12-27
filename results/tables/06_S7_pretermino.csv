@@ -1,0 +1,13 @@
+﻿"Jerarquía","Desenlace","Población (pretérmino)","n_si","N_si","n_no","N_no"
+"Primario","Cesárea","P2",515,1581,156,404
+"Secundario 1","Episiotomía","PV",94,1128,19,259
+"Secundario 2","Hemorragia posparto","P1T",140,1682,35,412
+"Secundario 3","Apego precoz","PN",1217,1719,271,412
+"Exploratorio","Desgarro III–IV (OASIS)","PV",2,1125,4,259
+"Exploratorio","Desgarro cualquier grado","PV",494,1125,98,259
+"Exploratorio","Posición no supina","PV",1083,1130,243,262
+"Exploratorio","Acompañamiento","P1T",1313,1793,325,464
+"Exploratorio","Lactancia en la 1.ª hora","PN",1030,1691,200,400
+"Exploratorio","Pinzamiento oportuno","PN",1622,1727,379,414
+"Exploratorio","Apgar 5 min < 7","PN",48,1480,13,342
+"Exploratorio","Ingreso materno a UCI","P1T",61,1788,33,463

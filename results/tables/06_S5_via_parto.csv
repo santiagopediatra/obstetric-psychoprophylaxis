@@ -1,0 +1,9 @@
+﻿"Desenlace","Población","Via","PSICO","n","N","p"
+"Hemorragia posparto","P1T","Cesárea","NO",56,938,0.05970149253731343
+"Hemorragia posparto","P1T","Cesárea","SI",235,3942,0.05961440892947742
+"Hemorragia posparto","P1T","Vaginal","NO",323,2356,0.13709677419354838
+"Hemorragia posparto","P1T","Vaginal","SI",1874,12601,0.14871835568605665
+"Apego precoz","PN","Cesárea","NO",749,1003,0.7467597208374875
+"Apego precoz","PN","Cesárea","SI",3342,4217,0.7925065212236186
+"Apego precoz","PN","Vaginal","NO",2295,2474,0.9276475343573161
+"Apego precoz","PN","Vaginal","SI",12374,13153,0.9407739679160648

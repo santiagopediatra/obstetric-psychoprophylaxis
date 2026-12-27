@@ -1,0 +1,2 @@
+﻿"N","prior_logRP","prior_otros","RP_mediana","RP_CrI_li","RP_CrI_ls","P_RP_lt_090","P_RP_lt_1","Rhat_max","ESS_bulk_min","ESS_tail_min","divergencias","Rhat_PSICO","ESS_bulk_PSICO","ESS_tail_PSICO"
+17612,"normal(0; 0,35)","normal(0; 1) coeficientes; student_t(3; 0; 2,5) intercepto",0.8596317321892051,0.7866847858189402,0.9387691378895564,0.85425,0.99975,1.002714914194501,1697.7543003759065,2566.528241696565,0,1.0011869196423548,6712.770454475719,3506.4706559886813

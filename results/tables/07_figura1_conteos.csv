@@ -1,0 +1,36 @@
+"type";"population";"item";"n";"denominator";"percentage"
+"Population";"Master dataset";"Master obstetric dataset";23621;;
+"Exposure";"Master dataset";"No documented childbirth preparation (0 sessions)";4086;23621;17,2981668853986
+"Exposure";"Master dataset";"Documented childbirth preparation (≥ 1 session)";19533;23621;82,6933660725626
+"Exposure";"Master dataset";"Missing exposure data";2;23621;0,00846704203886372
+"Population";"P0";"P0 · Initial cohort of obstetric events";23613;;
+"Exposure";"P0";"No documented childbirth preparation (0 sessions)";4080;23613;17,2786177105832
+"Exposure";"P0";"Documented childbirth preparation (≥ 1 session)";19533;23613;82,7213822894169
+"Population";"P1";"P1 · Singleton pregnancies";23353;;
+"Exposure";"P1";"No documented childbirth preparation (0 sessions)";4027;23353;17,2440371686721
+"Exposure";"P1";"Documented childbirth preparation (≥ 1 session)";19326;23353;82,7559628313279
+"Population";"P1T";"P1T · Term singleton pregnancies (≥ 37 weeks)";21089;;
+"Exposure";"P1T";"No documented childbirth preparation (0 sessions)";3562;21089;16,8903219687989
+"Exposure";"P1T";"Documented childbirth preparation (≥ 1 session)";17527;21089;83,1096780312011
+"Population";"P2";"P2 · Term singleton pregnancies with no documented prior cesarean delivery";17776;;
+"Exposure";"P2";"No documented childbirth preparation (0 sessions)";2957;17776;16,6347884788479
+"Exposure";"P2";"Documented childbirth preparation (≥ 1 session)";14819;17776;83,3652115211521
+"Population";"PV";"PV · Vaginal deliveries in P1T";15784;;
+"Exposure";"PV";"No documented childbirth preparation (0 sessions)";2518;15784;15,9528636594019
+"Exposure";"PV";"Documented childbirth preparation (≥ 1 session)";13266;15784;84,0471363405981
+"Population";"PN";"PN · Liveborn infants in P1T";20988;;
+"Exposure";"PN";"No documented childbirth preparation (0 sessions)";3526;20988;16,8000762340385
+"Exposure";"PN";"Documented childbirth preparation (≥ 1 session)";17462;20988;83,1999237659615
+"Exclusion";"Master dataset";"Abortion or uterine curettage";6;;
+"Exclusion";"Master dataset";"Missing exposure data";2;;
+"Exclusion";"P0";"Multifetal gestation";123;;
+"Exclusion";"P0";"Missing plurality data*";137;;
+"Exclusion";"P1";"Missing gestational age";3;;
+"Exclusion";"P1";"Preterm delivery**";2261;;
+"Exclusion";"P1T → P2";"Documented prior cesarean delivery";3313;;
+"Exclusion";"P1T → PV";"Cesarean delivery";5286;;
+"Exclusion";"P1T → PV";"Missing delivery mode";19;;
+"Exclusion";"P1T → PN";"Stillbirth";87;;
+"Exclusion";"P1T → PN";"Missing vital status at birth";14;;
+"Model";"P2";"Complete cases";17612;;
+"Model";"P2";"Excluded for incomplete data";164;;

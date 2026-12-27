@@ -1,0 +1,12 @@
+﻿"Analisis","Seccion","Periodo","N","sesiones_n","ces_global_n","ces_global_N","ces_sin_n","ces_sin_N","ces_con_n","ces_con_N","RP","LI95","LS95","Chi_cuadrado","gl","valor_p"
+"Exploratorio, no preespecificado","Descriptivo anual","2018",2648,2022,623,2648,154,626,469,2022,NA,NA,NA,NA,NA,NA
+"Exploratorio, no preespecificado","Descriptivo anual","2019",3202,2635,529,3202,115,567,414,2635,NA,NA,NA,NA,NA,NA
+"Exploratorio, no preespecificado","Descriptivo anual","2020",3048,2614,504,3042,89,429,415,2613,NA,NA,NA,NA,NA,NA
+"Exploratorio, no preespecificado","Descriptivo anual","2021",2984,2324,490,2978,110,655,380,2323,NA,NA,NA,NA,NA,NA
+"Exploratorio, no preespecificado","Descriptivo anual","2022",2992,2591,514,2990,74,399,440,2591,NA,NA,NA,NA,NA,NA
+"Exploratorio, no preespecificado","Descriptivo anual","2023",2900,2633,548,2895,64,263,484,2632,NA,NA,NA,NA,NA,NA
+"Exploratorio, no preespecificado","Descriptivo anual","Año no registrado",2,0,2,2,2,2,0,0,NA,NA,NA,NA,NA,NA
+"Exploratorio, no preespecificado","RP ajustada por período","2018–2019",5754,NA,NA,NA,NA,NA,NA,NA,0.8558935186612039,0.7573533460184665,0.96725487401279,NA,NA,NA
+"Exploratorio, no preespecificado","RP ajustada por período","2020–2021",5976,NA,NA,NA,NA,NA,NA,NA,0.8719208687537211,0.755830877965599,1.0058414170833143,NA,NA,NA
+"Exploratorio, no preespecificado","RP ajustada por período","2022–2023",5882,NA,NA,NA,NA,NA,NA,NA,0.8368800774997665,0.7136192835429064,0.9814312481003822,NA,NA,NA
+"Exploratorio, no preespecificado","Wald global de la interacción",NA,17612,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0.14115111975890465,2,0.9318573258384018
